@@ -12,7 +12,7 @@ public class ScrollingObject : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        //get the rigidbody2D component of the object
+        //get the Rigidbody2D component of the object
         rb2d = GetComponent<Rigidbody2D>();
         rb2d.velocity = new Vector2(GameControl.instance.scrollSpeed, 0);
     }
